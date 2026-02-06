@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafetería C++</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Playwrite+NZ+Basic:wght@100..400&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+
+    <!-- Header con Navegación -->
+    <header class="header">
+        <div class="header__container">
+            <div class="header__brand">
+                <h1 class="header__name">Cafetería C++</h1>
+                <p class="header__tagline">Donde siempre te damos más y más</p>
+            </div>
+            
+        <nav class="nav">
+            <ul class="nav__list">
+                <li class="nav__item">
+                    <a href="#inicio" class="nav__link nav__link--active">Inicio</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#nuestra-historia" class="nav__link">Nuestra Historia</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#platillos" class="nav__link">Platillos</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#bebidas" class="nav__link">Bebidas</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#ubicacion" class="nav__link">Ubicación</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#redes" class="nav__link">Redes Sociales</a>
+                </li>
+            </ul>
+         </nav>
+         </div>
+    </header>
+    
+    <!-- Página principal -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero" id="inicio">
+            <div class="hero__container">
+                <h2 class="hero__title">Nuestra Historia</h2>
+                <p class="hero__subtitle">Cafetería C++</p>
+                <p class="hero__description">
+                    Somos una pequeña cafetería la cual prepara sus alimentos y bebidas
+                    con gran pasarión además de un gran sabor. Esperamos que su visita sea
+                    agradable y disfrute de la experiencia. Recuerda: código limpio, café fuerte.
+                </p>
+                
+                <div class="hero__stats">
+                    <div class="stat">
+                        <span class="stat__fecha">Est. 2023</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Platillos section -->
+        <section class="foods" id="platillos">
+            <div class="food__container">
+                <h2 class="foods__title">Platillos</h2>
+                <p class="foods__description">
+                    En esta sección del menú se muestran todos los platillos
+                    que nuestros experimentados chefs preparan, todos con ingredientes frescos
+                    y de la mejor calidad posible.
+                </p>
+                
+                <div class="food__grid">
+                    <article class="food">
+                        <img src="assets/images/Croissant-JQ.jpg">
+                        <h3 class="food__title">BugFix Croissant</h3>
+                        <p class="food__description">
+                            Croissant relleno de jamón y queso, arregla cualquier bug matutino.
+                        </p>
+                        
+                        <h4 class="food__subtitle">Ingredientes:</h4>
+                        <ul class="food__ingredients">
+                            <li>Jamón: pavo, pollo, soya</li>
+                            <li>Queso: cheddar, blanco, amarillo</li>
+                            <li>Elige uno de estos aderezos: BBQ, ranch, buffalo</li>
+                        </ul>
+
+                        <div class="food__price">
+                            <p class="food__priced">Precio:</p>
+                            <span class="tag">$3.50</span>
+                        </div> 
+                    </article>
+                    
+                    <article class="food food--favorite">
+                        <span class="food__badge">Favorito de los clientes</span>
+                        <img src="assets/images/Sandwich.jpeg">
+                        <h3 class="food__title">Stack Overflow Sandwich</h3>
+                        <p class="food__description">
+                            Pan artesanal con pollo, queso y vegetales apilados en capas perfectas
+                        </p>
+
+                        <h4 class="food__subtitle">Ingredientes</h4>
+                        <ul class="food__ingredients">
+                            <li>Queso: cheddar, blanco, amarillo</li>
+                            <li>Vegetales: tomate, lechuga, pepino</li>
+                            <li>Elige uno de estos aderezos: BBQ, ranch, buffalo, guacamole</li>
+                        </ul>
+
+                        <div class="food__price">
+                            <p class="food__priced">Precio:</p>
+                            <span class="tag">$3.50</span>
+                        </div> 
+                    </article>
+
+                    <article class="food">
+                        <img src="assets/images/Wrap.jpg">
+                        <h3 class="food__title">Python Roll</h3>
+                        <p class="food__description">
+                            Wrap suave con pollo o vegetales, fácil de comer y muy flexible.
+                        </p>
+                        
+                        <h4 class="food__subtitle">Ingredientes:</h4>
+                        <ul class="food__ingredients">
+                            <li>Vegetales: tomate, lechuga, pepino, cebolla (blanca o morada), maíz dulce</li>
+                            <li>Elige uno de estos aderezos: BBQ, ranch, buffalo, guacamole</li>
+                        </ul>
+
+                        <div class="food__price">
+                            <p class="food__priced">Precio:</p>
+                            <span class="tag">$2.50</span>
+                        </div> 
+                    </article>
+
+                    <article class="food">
+                        <img src="assets/images/Tostada.jpg">
+                        <h3 class="food__title">Java Beans Toast</h3>
+                        <p class="food__description">
+                            Pan tostado con frijoles especiados y huevo, además de un acompañamiento y una salsa a elección.
+                        </p>
+                        
+                        <h4 class="food__subtitle">Ingredientes:</h4>
+                        <ul class="food__ingredients">
+                            <li>Acompañamientos: pico de gallo, porción de queso fresco (fresco o duro blando)</li>
+                            <li>Elige una de estas salsas: salsa roja, salsa verde, salsa de tomate picante</li>
+                        </ul>
+
+                        <div class="food__price">
+                            <p class="food__priced">Precio:</p>
+                            <span class="tag">$3.00</span>
+                        </div> 
+                    </article>
+
+                    <article class="food">
+                        <img src="assets/images/Hamburguesa.jpg">
+                        <h3 class="food__title">C++ Power Burger</h3>
+                        <p class="food__description">
+                            Hamburguesa doble de carne con queso, tocino, vegetales y salsa especial.
+                        </p>
+                        
+                        <h4 class="food__subtitle">Ingredientes:</h4>
+                        <ul class="food__ingredients">
+                            <li>Carne: res, soya</li>
+                            <li>Queso: cheddar, blanco, amarillo</li>
+                            <li>Vegetales: lechuga, tomate, pepinillos, cebolla (blanca o morada)</li>
+                        </ul>
+
+                        <div class="food__price">
+                            <p class="food__priced">Precio:</p>
+                            <span class="tag">$5.00</span>
+                        </div>    
+                    </article>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Bebidas -->
+        <section class="drinks" id="bebidas">
+            <div class="drinks__container">
+                <h2 class="drinks__title">Bebidas</h2>
+                <p class="drinks__description">
+                    Bebidas frias o calientes, todas las bebidas se adaptan a tu gusto,
+                    ideales para relajarse, disfrutar y pensar con claridad.
+                </p>
+                
+                <div class="drinks__grid">
+                    <article class="drink">
+                        <img src="assets/images/Espresso.jpg">
+                        <h3 class="drink__title">Hello World Espresso</h3>
+                        <p class="drink__description">
+                            Espresso intenso, simple y directo, ideal para iniciar el día.
+                        </p>
+                        
+                        <div class="drink__price">
+                            <p class="drink__priced">Precio:</p>
+                            <span class="tag">$1.25</span>
+                        </div>
+                    </article>
+                    
+                    <article class="drink">
+                        <img src="assets/images/Latte.jpeg">
+                        <h3 class="drink__title">Java Latte</h3>
+                        <p class="drink__description">
+                            Latte cremoso y equilibrado, perfecto para largas sesiones de estudio.
+                        </p>
+                        
+                        <div class="drink__price">
+                            <p class="drink__priced">Precio:</p>
+                            <span class="tag">$1.50</span>
+                        </div>
+                    </article>
+
+                    <article class="drink">
+                        <img src="assets/images/Mocha.jpg">
+                        <h3 class="drink__title">Python Mocha</h3>
+                        <p class="drink__description">
+                            Chocolate + café suave, dulce y versátil.
+                        </p>
+                        
+                        <div class="drink__price">
+                            <p class="drink__priced">Precio:</p>
+                            <span class="tag">$1.75</span>
+                        </div>
+                    </article>
+
+                    <article class="drink">
+                        <img src="assets/images/Frappe.jpeg">
+                        <h3 class="drink__title">CSS Frappé</h3>
+                        <p class="drink__description">
+                            Bebida fría con capas de crema y colores.
+                        </p>
+                        
+                        <div class="drink__price">
+                            <p class="drink__priced">Precio:</p>
+                            <span class="tag">$2.00</span>
+                        </div>
+                    </article>
+
+                    <article class="drink">
+                        <img src="assets/images/Cold-Brew.jpg">
+                        <h3 class="drink__title">C# Cold Brew</h3>
+                        <p class="drink__description">
+                            Cold brew fuerte, elegante y moderno.
+                        </p>
+                        
+                        <div class="drink__price">
+                            <p class="drink__priced">Precio:</p>
+                            <span class="tag">$1.25</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ubicación -->
+        <section class="map" id="ubicacion">
+            <div class="map__container">
+                <h2 class="map__title">¡Conoce nuestra ubicación!</h2>
+                <div class="map__wrapper">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2738.381962603098!2d-89.84861413787951!3d13.919444103092314!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f6297ff3b3c7655%3A0xe56c2676c97df427!2sParque%20La%20Concordia!5e0!3m2!1ses-419!2ssv!4v1770329394378!5m2!1ses-419!2ssv"
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen></iframe>
+                </div>
+                <p class="map__subtitle">Parque La Concordia, Ahuachapán, El Salvador <br> Lunes a viernes: 7:00 AM - 9:00 PM<br> Sabado: 8:00 AM - 2:00 PM</p>
+            </div>    
+        </section>
+
+        <!-- Redes -->
+        <section class="contact" id="redes">
+            <div class="contact__container">
+                <h2 class="contact__title">¡Nuestra redes sociales!</h2>
+                <p class="contact__description">
+                    Quieres estar al pendiente de nuestros nuevos productos, promociones, etc.
+                    ¡Siguenos en nuestras redes sociales!
+                </p>
+                
+                <div class="contact__methods">
+                    <div class="contact__method">
+                        <h3 class="contact__method-title">💻 Facebook</h3>
+                        <a href="#" class="contact__link">
+                            Cafetería C++
+                        </a>
+                    </div>
+                    
+                    <div class="contact__method">
+                        <h3 class="contact__method-title">📸 Instagram</h3>
+                        <a href="#" class="contact__link">
+                            Cafetería C++.sv
+                        </a>
+                    </div>
+                    
+                    <div class="contact__method">
+                        <h3 class="contact__method-title">🎵 TikTok</h3>
+                        <a href="#" class="contact__link">
+                            Cafetería C++.sv
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container">
+            <nav class="footer__nav">
+                <a href="#inicio" class="footer__link">Inicio</a>
+                <a href="#nuestra-historia" class="footer__link">Nuestra Historia</a>
+                <a href="#platillos" class="footer__link">Platillos</a>
+                <a href="#bebidas" class="footer__link">Bebidas</a>
+                <a href="#ubicacion" class="footer__link">Ubicación</a>
+                <a href="#redes" class="footer__link">Redes Sociales</a>
+            </nav>
+            
+            <p class="footer__copyrigth">
+                &copy; 2023 Cafetería C++. Todos los derechos reservados.
+            </p>
+            
+            <p class="footer__credits">
+                Código limpio, café fuerte.
+            </p>
+        </div>
+    </footer>
+    
+</body>
+</html>

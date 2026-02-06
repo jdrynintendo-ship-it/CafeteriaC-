@@ -1,0 +1,618 @@
+/* Resetear a medidas por default*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Variables de colores */
+:root {
+    --coffee-dark: #3B2F2F;
+    --coffee-cream: #F5EFE6;
+    --wood-brown: #8B5E3C;
+    --code-black: #1E1E1E;
+
+    --link-color: #9b6c4a;
+    --link-hover: #8B5E3C;
+
+    --btn-primary-bg: #6F4E37;
+    --btn-primary-hover: #3B2F2F;
+
+    --hero-bg: #3B2F2F;
+    --hero-title: #F5EFE6;
+    --hero-text: #E6D3C1;
+    --hero-btn-bg: #8B5E3C;
+    --hero-btn-hover: #6F4E37;
+}
+
+/* Estilos generales */
+body {
+    font-family: "Roboto Mono", Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #1e1e1e;
+    background-color: #f5efe6;
+}
+
+/* Tipografía general */
+
+h1,
+h2,
+h3,
+h4 {
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 16px;
+    color: #1e1e1e;
+}
+
+h1 {
+    font-size: 32px;
+    font-family: "Oswald", sans-serif, serif;
+}
+
+h2 {
+    font-size: 28px;
+    margin-top: 48px;
+    line-height: 60px;
+    font-family: "Oswald", sans-serif, serif;
+}
+
+h3 {
+    font-size: 24px;
+    margin-top: 32px;
+    line-height: 50px;
+}
+
+h4 {
+    font-size: 18px;
+    margin-top: 24px;
+}
+
+p {
+    margin-bottom: 16px;
+}
+
+/* Enlaces */
+a {
+    color: red;
+}
+
+a:hover {
+    color: lightcoral;
+    text-decoration: underline;
+}
+
+a:active {
+    color: chocolate;
+}
+
+/* Listas */
+ul {
+    list-style: none;
+}
+
+/* Imagenes */
+img {
+    height: 250px;
+    width: 250px;
+    border-radius: 0 100px 0 100px;
+    border: 5px solid rgb(255, 157, 0);
+
+}
+
+/* Header */
+.header {
+    background: #3b2f2f;
+    padding: 24px 0;
+}
+
+.header__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header__brand {
+    text-align: left;
+    margin-bottom: 0;
+}
+
+.header__name {
+    color: #f5efe6;
+    margin-bottom: 15px;
+}
+
+.header__tagline {
+    color: #f5efe6;
+    font-size: 16px;
+}
+
+/* Navegación */
+.nav {
+    text-align: left;
+}
+
+.nav__list {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.nav__item {
+    display: block;
+    margin: 0;
+    border-radius: 10px;
+}
+
+.nav__link {
+    padding: 8px 12px;
+    display: block;
+    color: var(--coffee-cream);
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.nav__link:hover {
+    background-color: chocolate;
+    color: var(--coffee-cream);
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.nav__link--active {
+    background-color: chocolate;
+    color: var(--coffee-cream);
+    border-radius: 10px;
+}
+
+/* Main content */
+.main {
+    margin: 0 auto;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+/* Hero Section */
+.hero {
+    padding: 64px 0;
+    text-align: center;
+    background: var(--hero-bg);
+    margin-bottom: 48px;
+    border-top: 20px solid var(--coffee-cream);
+}
+
+.hero__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 500px;
+    gap: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.hero__title {
+    font-size: 48px;
+    color: var(--hero-title);
+    margin-bottom: 24px;
+    font-weight: 600;
+}
+
+.hero__subtitle {
+    font-size: 24px;
+    color: var(--hero-title);
+    margin-bottom: 24px;
+    font-weight: 600;
+}
+
+.hero__description {
+    font-size: 18px;
+    color: var(--hero-text);
+    margin-bottom: 32px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero__stats {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+}
+
+.stat__fecha {
+    display: block;
+    font-size: 18px;
+    color: var(--hero-text);
+    margin-bottom: 6px;
+}
+
+/* Sección de comidas */
+.foods {
+    padding: 64px 0;
+    background-color: var(--coffee-cream);
+}
+
+.food__container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.foods__title {
+    text-align: center;
+    margin-bottom: 16px;
+    color: var(--code-black);
+}
+
+.foods__description {
+    text-align: center;
+    color: var(--coffee-dark);
+    margin-bottom: 48px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.food__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 0 20px;
+}
+
+/* Tarjetas de comida */
+.food {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--hero-btn-bg);
+    padding: 32px;
+    margin-bottom: 0;
+    border: 3px solid var(--code-black);
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.food:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+}
+
+.food--favorite {
+    border: 5px solid chocolate;
+}
+
+.food__badge {
+    background-color: chocolate;
+    color: var(--hero-text);
+    padding: 4px 12px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    display: inline-block;
+    margin-bottom: 16px;
+}
+
+.food__title {
+    color: var(--coffee-cream);
+    margin-bottom: 16px;
+}
+
+.food__description {
+    flex-grow: 1;
+    color: var(--hero-text);
+}
+
+.food__subtitle {
+    font-size: 16px;
+    color: var(--coffee-cream);
+    margin-top: 8px;
+    margin-bottom: 12px;
+}
+
+.food__ingredients {
+    list-style: disc;
+    padding-left: 24px;
+    margin-bottom: 24px;
+}
+
+.food__ingredients li{
+    color: var(--hero-text);
+    margin-bottom: 8px;
+}
+
+.food__price {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    color: var(--coffee-cream);
+    margin-bottom: 1.5rem;
+}
+
+.tag {
+    display: inline-block;
+    background-color: chocolate;
+    color: var(--hero-text);
+    padding: 4px 12px;
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 10px;
+}
+
+/* Sección de bebidas */
+.drinks {
+    padding: 64px 0;
+    background-color: var(--coffee-cream);
+}
+
+.drinks__container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.drinks__title {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.drinks__description {
+    text-align: center;
+    color: var(--code-black);
+    margin-bottom: 48px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.drinks__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 0 20px;
+}
+
+/* Tarjeta de bebidas */
+.drink {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--hero-btn-bg);
+    padding: 32px;
+    margin-bottom: 0;
+    border: 3px solid var(--code-black);
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.drink:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+}
+
+.drink__title {
+    color: var(--coffee-cream);
+    margin-bottom: 16px;
+}
+
+.drink__description {
+    flex-grow: 1;
+    color: var(--coffee-cream);
+}
+
+.drink__price {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    color: var(--coffee-cream);
+    margin-bottom: 1.5rem;
+}
+
+/* Mapa */
+.map {
+    padding: 96px 0;
+}
+
+.map__container {
+    background-color: var(--hero-btn-bg);
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 64px 32px;
+    border-radius: 24px;
+    text-align: center;
+}
+
+.map__title {
+    font-size: 28px;
+    margin-bottom: 32px;
+    color: var(--coffee-cream);
+}
+
+/* Wrapper */
+.map__wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.map__subtitle {
+    margin-top: 30px;
+    color: var(--coffee-cream);
+    font-size: 16px;
+}
+
+/* Iframe */
+.map__wrapper iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Sección de redes */
+.contact {
+    padding: 64px 0;
+    background: var(--hero-btn-bg);
+}
+
+.contact__container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.contact__title {
+    margin-bottom: 16px;
+    color: var(--coffee-cream);
+}
+
+.contact__description {
+    color: var(--coffee-cream);
+    margin-bottom: 48px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact__methods {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-bottom: 3rem;
+}
+
+.contact__method {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+    min-width: 200px;
+}
+
+.contact__method-title {
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: var(--hero-text);
+}
+
+.contact__link {
+    color: #3489db;
+    font-weight: 600;
+}
+
+/* Footer */
+.footer {
+    background: var(--btn-primary-hover);
+    color: var(--coffee-cream);
+    padding: 48px 0;
+    text-align: center;
+}
+
+.footer__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer__nav {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 0;
+}
+
+.footer__link {
+    padding: 8px 12px;
+    color: var(--coffee-cream);
+    margin: 0;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.footer__link:hover {
+    background-color: chocolate;
+    color: var(--coffee-cream);
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.footer__copyrigth {
+    color: var(--coffee-cream);
+    margin-bottom: 8px;
+}
+
+.footer__credits {
+    color: var(--coffee-cream);
+    font-size: 14px;
+}
+
+@media (max-width: 480px) {
+    .header__container {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .header__name {
+        font-size: 1.75rem;
+    }
+
+    .header__tagline {
+        font-size: 0.75rem;
+    }
+
+    .hero__title {
+        font-size: 32px;
+    }
+
+    .hero__subtitle {
+        font-size: 18px;
+    }
+
+    .hero__description {
+        font-size: 16px;
+    }
+
+    .nav {
+        max-width: 100%;
+    }
+
+    .nav__list {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+    }
+
+    .nav__link {
+        font-size: 0.875rem;
+        padding: 6px 10px;
+    }
+
+    .footer__nav {
+        gap: 1rem;
+    }
+}
